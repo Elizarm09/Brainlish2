@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Brainlish</title>
+  <link rel="icon" type="image/png" href="icon-logo.png">
+  <link rel="stylesheet" href="styleb2.css" />
+</head>
+<body>
+  <header>
+    <div class="logo-title">
+      <img src="logo.png" alt="Brainlish Logo" />
+      <span role="img" aria-label="bee">🐝</span> B2 LEVEL
+    </div>
+  </header>
+
+  <div class="container">
+    <!-- Sidebar for Subtabs -->
+    <aside class="sidebar" id="sidebar">
+      <button class="toggle-arrow" onclick="toggleSidebar()">➡</button>
+      <nav class="subtabs" role="tablist">
+        <!-- Botones modificados para incluir iconos y etiquetas para el colapsado -->
+        <button class="subtab-button" onclick="openSubTab(event, 'b2-listening')" role="tab" aria-selected="true">
+          <span class="subtab-icon">🎧</span><span class="subtab-label">Listening</span>
+        </button>
+        <button class="subtab-button" onclick="openSubTab(event, 'b2-grammar')" role="tab" aria-selected="false">
+          <span class="subtab-icon">📚</span><span class="subtab-label">Grammar</span>
+        </button>
+        <button class="subtab-button" onclick="openSubTab(event, 'b2-speaking')" role="tab" aria-selected="false">
+          <span class="subtab-icon">🗣️</span><span class="subtab-label">Speaking</span>
+        </button>
+        <button class="subtab-button" onclick="openSubTab(event, 'b2-reading')" role="tab" aria-selected="false">
+          <span class="subtab-icon">📖</span><span class="subtab-label">Reading</span>
+        </button>
+      </nav>
+
+      <!-- Logout integrado en la regleta, mantiene la temática usando .subtab-button -->
+      <div class="subtab-actions" style="margin-top:12px; padding:0 8px;">
+        <button id="logoutBtnStudent" class="subtab-button" title="Logout" aria-label="Logout" style="display:inline-flex;align-items:center;gap:.5rem;">
+          <span class="subtab-icon">🚪</span>
+          <span class="subtab-label">Logout</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+
+      
+        <!-- Listening -->
+        <section id="b2-listening" class="subtab-content" style="display: block;">
+          <h3>🎧 Listening Practice</h3>   
+
+        <section id="Art & Creativity" class="topic-section">
+          <h4>Art & Creativity</h4>
+          <p>💡 Click on the buttons to listen to the pronunciation!</p>
+          <div class="image-container">
+
+
+             <li class="play-word"> <button onclick="readPhrase('abstract expressionism')"> abstract expressionism</button>
+                <img src="Art & Creativity/abstract expressionism.jpeg" alt="abstract expressionism">
+                <p>Expresionismo abstracto</p>
+              </li>
+  
+               
+                 <li class="play-word"> <button onclick="readPhrase('artistic interpretation')">artistic interpretation</button>
+                <img src="Art & Creativity/artistic interpretation.jpeg" alt="artistic interpretation">
+                <p>Interpretación artística</p>
+              </li>
+
+
+              <li class="play-word"> <button onclick="readPhrase('cinematic storytelling')">cinematic storytelling</button>
+                <img src="Art & Creativity/cinematic storytelling.jpeg" alt="cinematic storytelling">
+                <p>Narración cinematográfica</p>
+                </li>
+            
+              <li class="play-word"> <button onclick="readPhrase('creative process')">creative process</button>
+                <img src="Art & Creativity/creative process.jpeg" alt="creative process">
+                <p>Proceso creativo</p>
+                </li>
+            
+              <li class="play-word"> <button onclick="readPhrase('literary symbolism')">literary symbolism</button>
+                <img src="Art & Creativity/literary symbolism.jpeg" alt="literary symbolism">
+                <p>Simbolismo literario</p>
+                </li>
+
+              <li class="play-word"> <button onclick="readPhrase('musical composition')">musical composition</button>
+                <img src="Art & Creativity/musical composition.jpeg" alt="musical composition">
+                <p>Composición musical</p>
+              </li> 
+            
+             
+            </div>
+          </section>
+
+
+          <section id="Business & Economy" class="topic-section">
+                <h4>Business & Economy</h4>
+                <div class="image-container">
+
+
+             <li class="play-word"> <button onclick="readPhrase('competitive advantage')">competitive advantage</button>
+              <img src="Business & Economy/competitive advantage.jpeg" alt="competitive advantage">
+              <p>Ventaja competitiva</p>
+              </li>
+               
+                 <li class="play-word"> <button onclick="readPhrase('consumer demand')">consumer demand</button>
+                <img src="Business & Economy/consumer demand.jpeg" alt="consumer demand">
+                <p>Demanda del consumidor</p>
+              </li>
+
+
+              <li class="play-word"> <button onclick="readPhrase('financial stability')">financial stability</button>
+                <img src="Business & Economy/financial stability.jpeg" alt="financial stability">
+                <p>Estabilidad financiera</p>
+              </li>
+
+
+              <li class="play-word"> <button onclick="readPhrase('Market Trends')">Market Trends</button>
+                <img src="Business & Economy/Market Trends.jpeg" alt="Market Trends">
+                <p>Tendencias del mercado</p>
+
+
+              <li class="play-word"> <button onclick="readPhrase('Profit margin')">Profit margin</button>
+                <img src="Business & Economy/Profit margin.jpeg" alt="Profit margin">
+                <p>Margen de beneficio</p>
+                </li>
+
+           
+              <li class="play-word"> <button onclick="readPhrase('Supplier relationship')">Supplier relationship</button>
+                <img src="Business & Economy/Supplier relationship.jpeg" alt="Supplier relationship">
+                <p>Relación con proveedores</p>
+              </li>         
+
+            </div>
+          </section>
+
+
+
+        <section id="Science and Environment" class="topic-section">
+                <h4>Science and Environment</h4>
+                <div class="image-container">
+
+
+             <li class="play-word"> <button onclick="readPhrase('climate resilience')">climate resilience</button>
+              <img src="Science and Environment/climate resilience.jpeg" alt="climate resilience">
+              <p>Resiliencia climática</p>
+              </li>
+  
+               
+                 <li class="play-word"> <button onclick="readPhrase('ecosystem balance')">ecosystem balance</button>
+                <img src="Science and Environment/ecosystem balance.jpeg" alt="ecosystem balance">
+                <p>Equilibrio del ecosistema</p>
+              </li>
+
+
+              <li class="play-word"> <button onclick="readPhrase('Genetic engineering')">Genetic engineering</button>
+                <img src="Science and Environment/Genetic engineering.jpeg" alt="Genetic engineering">
+                <p>Ingeniería genética</p>
+                </li>
+            
+            
+              <li class="play-word"> <button onclick="readPhrase('renewable energy')">renewable energy</button>
+                <img src="Science and Environment/renewable energy.jpeg" alt="renewable energy">
+                <p>Energía renovable</p>
+                </li>
+
+
+              <li class="play-word"> <button onclick="readPhrase('scientific breakthrough')">scientific breakthrough</button>
+                <img src="Science and Environment/scientific breakthrough.jpeg" alt="scientific breakthrough">
+                <p>Avance científico</p>
+              </li> 
+            
+              <li class="play-word"> <button onclick="readPhrase('sustainability measures')">sustainability measures</button>
+                <img src="Science and Environment/sustainability measures.jpeg" alt="sustainability measures">
+                <p>Medidas de sostenibilidad</p>
+                </li>
+            
+            </div>
+          </section>
+
+        </section> <!--END LISTENING-->
+
+ <!-- Grammar B2-->
+      <section id="b2-grammar" class="subtab-content" style="display: none;">
+        <h3>Grammar Practice</h3>
+        <div id="subtab-grammar">
+
+
+<!-- 1. HYPOTHETICAL SITUATIONS -->
+<article class="activity-card"  data-actividad-id="HYPOTHETICAL SITUATIONS(Grammar)">
+  <h3>Subjunctive Mood – Hypothetical Situations</h3>
+  <p><strong>1.Choose the correct sentence:</strong>"If I ___ president, I would improve education."</p>
+  <button onclick="checkAnswer(this, false)">was</button>
+  <button onclick="checkAnswer(this, true)">were</button>
+  <button onclick="checkAnswer(this, false)">am</button>
+  <button onclick="checkAnswer(this, false)">be</button>
+  <p class="message-result"></p>
+  <button class="retry-btn" onclick="resetCard(this)" style="display:none; margin-top: 10px;">
+  🔄 Try again
+</button>
+</article>
+
+<!-- 2. CLEFT SENTENCES -->
+<article class="activity-card" data-actividad-id="CLEFT SENTENCES(Grammar)">
+  <h3>Emphasis</h3>
+  <p><strong>2.Which sentence correctly emphasizes the subject?</strong></p>
+  <button onclick="checkAnswer(this, true)">It was my sister who won the competition.</button>
+  <button onclick="checkAnswer(this, false)">My sister was the competition winner.</button>
+  <button onclick="checkAnswer(this, false)">My sister, the winner, was happy.</button>
+  <button onclick="checkAnswer(this, false)">The winner was my sister.</button>
+  <p class="message-result"></p>
+  <button class="retry-btn" onclick="resetCard(this)" style="display:none; margin-top: 10px;">
+  🔄 Try again
+</button>
+</article>
+
+<!--3.Order the phrase-->
+<article class="activity-card" data-actividad-id="actividad3(Grammar)">
+  <p><strong>3. Put the words in the correct order (click to build):</strong></p>
+
+  <!-- Palabras disponibles (arrastrables como botones) -->
+  <div id="wordOptions" class="drag-container" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px;">
+    <div class="draggable" draggable="true" style="background: #00ccff; color: white; padding: 10px 15px; border-radius: 8px; cursor: move; user-select: none; font-weight: bold;">Technology</div>
+    <div class="draggable" draggable="true" style="background: #00ccff; color: white; padding: 10px 15px; border-radius: 8px; cursor: move; user-select: none; font-weight: bold;">can</div>
+    <div class="draggable" draggable="true" style="background: #00ccff; color: white; padding: 10px 15px; border-radius: 8px; cursor: move; user-select: none; font-weight: bold;">unite</div>
+    <div class="draggable" draggable="true" style="background: #00ccff; color: white; padding: 10px 15px; border-radius: 8px; cursor: move; user-select: none; font-weight: bold;">people,</div>
+    <div class="draggable" draggable="true" style="background: #00ccff; color: white; padding: 10px 15px; border-radius: 8px; cursor: move; user-select: none; font-weight: bold;">yet</div>
+    <div class="draggable" draggable="true" style="background: #00ccff; color: white; padding: 10px 15px; border-radius: 8px; cursor: move; user-select: none; font-weight: bold;">it</div>
+    <div class="draggable" draggable="true" style="background: #00ccff; color: white; padding: 10px 15px; border-radius: 8px; cursor: move; user-select: none; font-weight: bold;">may</div>
+    <div class="draggable" draggable="true" style="background: #00ccff; color: white; padding: 10px 15px; border-radius: 8px; cursor: move; user-select: none; font-weight: bold;">also</div>
+    <div class="draggable" draggable="true" style="background: #00ccff; color: white; padding: 10px 15px; border-radius: 8px; cursor: move; user-select: none; font-weight: bold;">isolate</div>
+    <div class="draggable" draggable="true" style="background: #00ccff; color: white; padding: 10px 15px; border-radius: 8px; cursor: move; user-select: none; font-weight: bold;">them.</div>
+  </div>
+
+  <!-- Cuadro donde se colocan las palabras (zonas drop en fila) -->
+  <div id="sentenceBox" class="sentence-box" style="display: flex; flex-wrap: wrap; gap: 8px; border: 2px dashed #00ccff; padding: 15px; min-height: 60px; margin-bottom: 15px; border-radius: 8px; background: rgba(0, 204, 255, 0.05);">
+    <div class="drop-zone" data-correct="Technology" style="border: 1px solid #ccc; padding: 10px 15px; min-width: 50px; text-align: center; background: white; border-radius: 6px; flex: 1; min-height: 40px; display: flex; align-items: center; justify-content: center;"></div>
+    <div class="drop-zone" data-correct="can" style="border: 1px solid #ccc; padding: 10px 15px; min-width: 50px; text-align: center; background: white; border-radius: 6px; flex: 1; min-height: 40px; display: flex; align-items: center; justify-content: center;"></div>
+    <div class="drop-zone" data-correct="unite" style="border: 1px solid #ccc; padding: 10px 15px; min-width: 50px; text-align: center; background: white; border-radius: 6px; flex: 1; min-height: 40px; display: flex; align-items: center; justify-content: center;"></div>
+    <div class="drop-zone" data-correct="people," style="border: 1px solid #ccc; padding: 10px 15px; min-width: 50px; text-align: center; background: white; border-radius: 6px; flex: 1; min-height: 40px; display: flex; align-items: center; justify-content: center;"></div>
+    <div class="drop-zone" data-correct="yet" style="border: 1px solid #ccc; padding: 10px 15px; min-width: 50px; text-align: center; background: white; border-radius: 6px; flex: 1; min-height: 40px; display: flex; align-items: center; justify-content: center;"></div>
+    <div class="drop-zone" data-correct="it" style="border: 1px solid #ccc; padding: 10px 15px; min-width: 50px; text-align: center; background: white; border-radius: 6px; flex: 1; min-height: 40px; display: flex; align-items: center; justify-content: center;"></div>
+    <div class="drop-zone" data-correct="may" style="border: 1px solid #ccc; padding: 10px 15px; min-width: 50px; text-align: center; background: white; border-radius: 6px; flex: 1; min-height: 40px; display: flex; align-items: center; justify-content: center;"></div>
+    <div class="drop-zone" data-correct="also" style="border: 1px solid #ccc; padding: 10px 15px; min-width: 50px; text-align: center; background: white; border-radius: 6px; flex: 1; min-height: 40px; display: flex; align-items: center; justify-content: center;"></div>
+    <div class="drop-zone" data-correct="isolate" style="border: 1px solid #ccc; padding: 10px 15px; min-width: 50px; text-align: center; background: white; border-radius: 6px; flex: 1; min-height: 40px; display: flex; align-items: center; justify-content: center;"></div>
+    <div class="drop-zone" data-correct="them" style="border: 1px solid #ccc; padding: 10px 15px; min-width: 50px; text-align: center; background: white; border-radius: 6px; flex: 1; min-height: 40px; display: flex; align-items: center; justify-content: center;"></div>
+  </div>
+
+  <!-- Botón verificar -->
+  <button id="checkBtn" onclick="checkDragOrder(this)" style="background: #00ccff; color: white; padding: 12px 20px; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 16px;">Check Order</button>
+  
+  <!-- Resultado -->
+  <p id="dragResult" class="message-result" style="margin-top: 15px; font-weight: bold; text-align: center;"></p>
+
+  <!-- Reintentar -->
+  <button class="retry-btn" style="display:none; margin-top: 10px; background: #99ccff; color: white; padding: 10px 15px; border: none; border-radius: 8px; cursor: pointer;" onclick="setupClickWords()">
+    🔄 Try again
+  </button>
+</article>
+
+
+<!--4.Omitting Words-->
+<article class="activity-card" data-actividad-id="Omitting Words(Grammar)">
+  <h3>Omitting Words</h3>
+  <p><strong>4.Choose the sentence with proper ellipsis use:</strong> <br>"I can play the piano, and my brother can ___ too."</p>
+  <button onclick="checkAnswer(this, true)">She could have studied harder for the exam.</button>
+  <button onclick="checkAnswer(this, false)">She could study harder for the exam.</button>
+  <button onclick="checkAnswer(this, false)">She could studied harder for the exam.</button>
+  <button onclick="checkAnswer(this, false)">She could has studied harder for the exam.</button>
+  <p class="message-result"></p>
+  <button class="retry-btn" onclick="resetCard(this)" style="display:none; margin-top: 10px;">
+  🔄 Try again
+</button>
+</article>
+
+
+<!-- 5. Converting Verbs to Nouns -->
+<article class="activity-card" data-actividad-id="Converting Verbs to Nouns(Grammar)">
+  <h3>Converting Verbs to Nouns</h3>
+  <p><strong>5. What is the correct nominalized form?</strong><br>"The manager decided to improve work conditions."</p>
+  <button onclick="checkAnswer(this, true)">The manager made an improvement in work conditions.</button>
+  <button onclick="checkAnswer(this, false)">The manager improved conditions at work.</button>
+  <button onclick="checkAnswer(this, false)">The manager wants better conditions.</button>
+  <button onclick="checkAnswer(this, false)">Work conditions are decided by the manager.</button>
+  <p class="message-result"></p>
+  <button class="retry-btn" onclick="resetCard(this)" style="display:none; margin-top: 10px;">
+  🔄 Try again
+</button>
+</article>
+
+<!-- 6. Shortening Sentences -->
+<article class="activity-card" data-actividad-id="Shortening Sentences(Grammar)">
+  <h3>Shortening Sentences</h3> 
+  <p><strong>6. Choose the correct transformation:</strong>"Since he was exhausted, he went to bed early."</p>
+  <button onclick="checkAnswer(this, true)">Exhausted, he went to bed early.</button>
+  <button onclick="checkAnswer(this, false)">He went to bed early because tired.</button>
+  <button onclick="checkAnswer(this, false)">Exhausting, he slept early.</button>
+  <button onclick="checkAnswer(this, false)">Tired he went to bed.</button>
+  <p class="message-result"></p>
+    <button class="retry-btn" onclick="resetCard(this)" style="display:none; margin-top: 10px;">
+  🔄 Try again
+</button>
+</article>
+
+
+<!-- 7. Formal Structures -->
+<article class="activity-card" data-actividad-id="Shortening Sentences(Grammar)">
+  <h3>Formal Structures</h3> 
+  <p><strong>7. Which sentence is correct?</strong></p>
+  <button onclick="checkAnswer(this, true)">Hardly had the meeting started when the phone rang.</button>
+  <button onclick="checkAnswer(this, false)">Hardly the meeting started when the phone rang.</button>
+  <button onclick="checkAnswer(this, false)">The meeting started hardly when the phone rang.</button>
+    <button onclick="checkAnswer(this, false)">The phone hardly rang when the meeting started.</button>
+  <p class="message-result"></p>
+  <button class="retry-btn" onclick="resetCard(this)" style="display:none; margin-top: 10px;">
+  🔄 Try again
+</button>
+</article>
+
+<!-- 8. Softening Statements -->
+<article class="activity-card" data-actividad-id="Softening Statements(Grammar)">
+  <h3>Softening Statements</h3>
+  <p><strong>8. Which sentence properly uses hedging?</strong></p>
+  <button onclick="checkAnswer(this, true)">It seems that the economy is improving.</button>
+  <button onclick="checkAnswer(this, false)">The economy is improving quickly.</button>
+  <button onclick="checkAnswer(this, false)">The economy has definitely improved.</button>
+  <button onclick="checkAnswer(this, false)">Everyone knows the economy is perfect now.</button>
+  <p class="message-result"></p>
+  <button class="retry-btn" onclick="resetCard(this)" style="display:none; margin-top: 10px;">
+  🔄 Try again
+</button>
+</article>
+
+<!-- 9. Progressing Change-->
+<article class="activity-card" data-actividad-id="Progressing Change(Grammar)">
+  <h3>Progressing Change</h3>
+  <p><strong>9.Which sentence correctly expresses increasing change?</strong></p>
+  <button onclick="checkAnswer(this, false)">The more I studied, more I understand.</button>
+  <button onclick="checkAnswer(this, true)">The more I study, the more I understand.</button>
+  <button onclick="checkAnswer(this, false)">I study more and I understand.</button>
+  <button onclick="checkAnswer(this, false)">Studying makes me understand.</button>
+  <p class="message-result"></p>
+  <button class="retry-btn" onclick="resetCard(this)" style="display:none; margin-top: 10px;">
+  🔄 Try again
+</button>
+</article>
+
+<!-- 10. Natural Word Combinations -->
+<article class="activity-card" data-actividad-id="Natural Word Combinations(Grammar)">
+  <h3>Natural Word Combinations</h3>
+  <p><strong>10. Choose the best collocation:</strong>"This book provides ___ insight into global economics."</p>
+  <button onclick="checkAnswer(this, false)">heavy.</button>
+  <button onclick="checkAnswer(this, false)">deep.</button>
+  <button onclick="checkAnswer(this, true)">valuable</button>
+  <button onclick="checkAnswer(this, false)">weighty</button>
+  <p class="message-result"></p>
+  <button class="retry-btn" onclick="resetCard(this)" style="display:none; margin-top: 10px;">
+  🔄 Try again
+</button>
+</article>    
+
+<!-- 11. Advanced Relative Clauses -->
+<article class="activity-card" data-actividad-id="Advanced Relative Clauses(Grammar)">
+  <h3>Advanced Relative Clauses</h3>
+  <p><strong>11. Which sentence correctly uses an advanced relative clause?</strong></p>
+  <button onclick="checkAnswer(this, false)">The man stolen car was upset.</button>
+  <button onclick="checkAnswer(this, false)">The man which car was stolen is upset.</button>
+  <button onclick="checkAnswer(this, false)">The man who car stolen was upset.</button>
+  <button onclick="checkAnswer(this, true)">The man, whose car was stolen, was upset.</button>
+  <p class="message-result"></p>
+    <button class="retry-btn" onclick="resetCard(this)" style="display:none; margin-top: 10px;">
+  🔄 Try again
+</button>
+</article>
+          
+<!-- 12. Matching activity -->
+
+<article class="activity-card" id="match-activity" data-actividad-id="actividad12 (Grammar)">
+  <p><strong>12. Match each word with its corresponding image:</strong></p>
+
+  <!-- Fila de palabras -->
+  <div class="match-row" id="wordRow"></div>
+
+  <!-- Fila de imágenes -->
+  <div class="match-row" id="imageRow"></div>
+
+  <!-- Resultado -->
+  <p class="message-result" id="matchResult"></p>
+
+  <!-- Botón de verificar -->
+  <button class="check-btn" id="checkButton" onclick="checkMatches()">✔️ Check</button>
+
+  <!-- Botón de reinicio -->
+  <button class="retry-btn" id="tryAgainButton" style="display:none;" onclick="setupMatchActivity()">🔄 Try again</button>
+</article>
+</section><!---End grammar B2-->
+
+
+
+<!-- Speaking B2-->
+<section id="b2-speaking" class="subtab-content" style="display: none;">
+  <h3>🗣️ Speaking Section</h3>
+  <div class="speaking-exercise">
+    
+    <!-- Tarjeta 1: Art -->
+    <article class="activity-card" data-dialogos='[
+      { "pregunta": "I love abstract expressionism—colors can express emotions.", "respuesta": "Like literary symbolism, where objects hold deeper meaning." },
+      { "pregunta": "Exactly! Music does this through musical composition.", "respuesta": "And films use cinematic storytelling for emotional impact." },
+      { "pregunta": "Every piece allows artistic interpretation by the audience.", "respuesta": "That’s what makes the creative process so exciting!" }
+    ]'>
+      <p>🎨🖌️<strong>Topic:</strong> Art in Motion</p>  
+      <p><strong>Say aloud:</strong> <span class="fraseObjetivo"></span></p>
+      <button class="speakBtn">🎤 Speak</button>
+      <button class="repeatPhraseBtn">🔊 Listen</button>
+      <p class="resultado"></p>
+      <p class="mensajeError error-message hidden">❌ Incorrect. Try again.</p>
+      <button class="retryBtn hidden">🔄 Retry</button>
+      <p class="message-result"></p>
+      <button class="nextBtn">➡️ Next</button>
+      <button class="repeatAnswerBtn hidden">🗣️ Listen</button>
+    </article>
+
+  <!-- Tarjeta 2: University -->
+<article class="activity-card" data-dialogos='[
+  { "pregunta": "Did you finish the task that teacher Irina sent about the ecosystem balance?", "respuesta": "Yes, I researched its impact on animals." },
+  { "pregunta": "I wrote about renewable energy and its effects.", "respuesta": "Interesting! I also included climate resilience." },
+  { "pregunta": "Did you see the article on the scientific breakthrough in solar energy?", "respuesta": "Yes, it discusses new sustainability measures." },
+  { "pregunta": "What about the genetic engineering section?", "respuesta": "I’ll explain it with examples in class." }
+]'>
+  <p>🏫 <strong>Topic:</strong> Choosing the Right Path!</p>  
+  <p><strong>Say aloud:</strong> <span class="fraseObjetivo"></span></p>
+  <button class="speakBtn">🎤 Speak</button>
+  <button class="repeatPhraseBtn">🔊 Listen</button>
+  <p class="resultado"></p>
+  <p class="mensajeError error-message hidden">❌ Incorrect. Try again.</p>
+  <button class="retryBtn hidden">🔄 Retry</button>
+  <p class="message-result"></p>
+  <button class="nextBtn">➡️ Next</button>
+  <button class="repeatAnswerBtn hidden">🗣️ Listen</button>
+</article>
+  </div>
+</section> <!-----End Speaking B2-->
+
+        <!-- Reading B2-->
+        <section id="b2-reading" class="subtab-content" style="display: none;">
+         <article class="activity-card">
+            <h3>📖 Reading Section</h3>
+            <h4>The Startup Gamble</h4>
+            <p>Emma always dreamed of starting her own company. After researching market trends, she realized there was growing consumer demand for eco-friendly fashion.</p>
+            <p>She worked hard to build a strong supply chain and ensure her brand had a competitive advantage.</p>
+            <p>At first, profits were low, and she struggled to maintain financial stability. However, by adjusting her strategy, she improved her profit margin and expanded her business. After two years, her startup became one of the leading brands in sustainable clothing.</p>
+            <button onclick="speakReadingText(this)">🔊 Read aloud</button>
+           <button class="stop-btn" style="display: none;" onclick="stopReading(this)">⏹️ Stop</button>
+
+
+            <p><strong>What helped Emma’s startup grow?</strong></p>
+            <button onclick="checkReadingAnswer(this, false)">Ignoring market trends</button>
+            <button onclick="checkReadingAnswer(this, true)">Adjusting her strategy</button>
+            <button onclick="checkReadingAnswer(this, false)">Raising prices too high</button>
+            <p class="message-result"></p>
+            <button class="retry-btn" onclick="resetCard(this)" style="display: none;">🔄 Try Again</button>
+          </article>
+
+          <article class="activity-card">
+            <h4>The Future of Energy</h4>
+           <p>Liam was passionate about environmental issues and wanted to develop renewable energy solutions.<br> His team studied ecosystem balance and how different technologies affected nature.<br> They worked on projects promoting climate resilience by creating solar-powered devices.</p>
+           <p>During an experiment, they achieved a major scientific breakthrough that made solar panels more efficient. These new panels followed sustainability measures, reducing waste and increasing energy output. Their work in genetic engineering also helped plants adapt to changing weather conditions. </p>
+            <button onclick="speakReadingText(this)">🔊 Read aloud</button>
+           <button class="stop-btn" style="display: none;" onclick="stopReading(this)">⏹️ Stop</button>
+
+
+            <p><strong>What breakthrough did Liam’s team achieve?</strong></p>
+            <button onclick="checkReadingAnswer(this, false)">Creating more plastic waste</button>
+            <button onclick="checkReadingAnswer(this, false)">Making fossil fuels stronger</button>
+            <button onclick="checkReadingAnswer(this, true)">Improving solar panels</button>
+            <p class="message-result"></p>
+            <button class="retry-btn" onclick="resetCard(this)" style="display: none;">🔄 Try Again</button>
+          </article>
+
+          <article class="activity-card">
+            <h4>A Hidden Talent</h4>
+            <p>Andre had always admired abstract expressionism, but she had never tried painting herself. One day, she decided to experiment. She loved the freedom of artistic interpretation and used bold colors in her work.</p>
+            <p>As she learned more about cinematic storytelling, she realized that movies and paintings shared a lot in common. Inspired by literary symbolism, she started adding deeper meanings to her art. Soon, her musical composition skills helped her design a gallery that mixed sound and visuals, showcasing her creative process in a unique way.</p>
+            <button onclick="speakReadingText(this)">🔊 Read aloud</button>
+            <button class="stop-btn" style="display: none;" onclick="stopReading(this)">⏹️ Stop</button>
+
+
+            <p><strong>What did Sofia discover about painting and movies?</strong></p>
+            <button onclick="checkReadingAnswer(this, false)">Movies are only about actors</button>
+            <button onclick="checkReadingAnswer(this, false)">Painting has no deep meaning</button>
+            <button onclick="checkReadingAnswer(this, true)">They both use storytelling</button>
+            <p class="message-result"></p>
+            <button class="retry-btn" onclick="resetCard(this)" style="display: none;">🔄 Try Again</button>
+          </article>
+          </section> <!----End Reading B2-->  
+
+<!-- Navegación global entre subtabs -->
+<div id="navigation-buttons" style="display: flex; justify-content: space-between; margin-top: 2rem;">
+  <div id="last-section-btn" style="text-align: left; display: none;">
+    <button onclick="mostrarSubtabAnterior()" style="font-size: 1.2rem;">⬅️ Last</button>
+  </div>
+
+  <div id="next-section-btn" style="text-align: right;">
+    <button onclick="mostrarSiguienteSubtab()" style="font-size: 1.2rem;">➡️ Next</button>
+  </div>
+</div>
+
+      </section>
+    </main>
+  </div>
+
+  <footer>
+  <h5>&copy; Mahanaym 2025 By Elizabeth Román, Leandro Escorza, Abigail Umaquisa y Matias Vela
+
+  </h5>
+</footer>
+ <script src="scriptb2.js"></script>
+</body>
+</html>

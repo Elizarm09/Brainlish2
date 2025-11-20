@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Brainlish</title>
+  <link rel="icon" type="image/png" href="icon-logo.png">
+  <link rel="stylesheet" href="styleb1plus.css" />
+</head>
+<body>
+  <header>
+    <div class="logo-title">
+      <img src="logo.png" alt="Brainlish Logo" />
+      <span role="img" aria-label="bee">🐝</span> B1+ LEVEL
+    </div>
+  </header>
+
+  <div class="container">
+    <!-- Sidebar for Subtabs -->
+    <aside class="sidebar" id="sidebar">
+      <button class="toggle-arrow" onclick="toggleSidebar()">➡</button>
+      <nav class="subtabs" role="tablist">
+        <!-- Botones modificados para incluir iconos y etiquetas para el colapsado -->
+        <button class="subtab-button" onclick="openSubTab(event, 'b1plus-listening')" role="tab" aria-selected="true">
+          <span class="subtab-icon">🎧</span><span class="subtab-label">Listening</span>
+        </button>
+        <button class="subtab-button" onclick="openSubTab(event, 'b1plus-grammar')" role="tab" aria-selected="false">
+          <span class="subtab-icon">📚</span><span class="subtab-label">Grammar</span>
+        </button>
+        <button class="subtab-button" onclick="openSubTab(event, 'b1plus-speaking')" role="tab" aria-selected="false">
+          <span class="subtab-icon">🗣️</span><span class="subtab-label">Speaking</span>
+        </button>
+        <button class="subtab-button" onclick="openSubTab(event, 'b1plus-reading')" role="tab" aria-selected="false">
+          <span class="subtab-icon">📖</span><span class="subtab-label">Reading</span>
+        </button>
+      </nav>
+
+      <!-- Logout integrado en la regleta, mantiene la temática usando .subtab-button -->
+      <div class="subtab-actions" style="margin-top:12px; padding:0 8px;">
+        <button id="logoutBtnStudent" class="subtab-button" title="Logout" aria-label="Logout" style="display:inline-flex;align-items:center;gap:.5rem;">
+          <span class="subtab-icon">🚪</span>
+          <span class="subtab-label">Logout</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+
+      
+        <!-- Listening -->
+        <section id="b1plus-listening" class="subtab-content" style="display: block;">
+          <h3>🎧 Listening Practice</h3>   
+
+        <section id="Useful Expressions" class="topic-section">
+          <h4>Useful Expressions</h4>
+          <p>💡 Click on the buttons to listen to the pronunciation!</p>
+          <div class="image-container">
+
+
+             <li class="play-word"> <button onclick="readPhrase('To come up with')">To come up with</button>
+                <img src="Useful Expressions/To come up with.jpeg" alt="To come up with">
+                <p>Idear</p>
+              </li>
+  
+               
+                 <li class="play-word"> <button onclick="readPhrase('To get the hang of')">To get the hang of</button>
+                <img src="Useful Expressions/To get the hang of.jpg" alt="To get the hang of">
+                <p>Agarrarle el truco</p>
+              </li>
+
+
+              <li class="play-word"> <button onclick="readPhrase('To go the extra mile')">To go the extra mile</button>
+                <img src="Useful Expressions/To go the extra mile.jpeg" alt="To go the extra mile">
+                <p>Hacer un esfuerzo adicional</p>              
+              </li>
+            
+            
+              <li class="play-word"> <button onclick="readPhrase('To make up your mind')">To make up your mind</button>
+                <img src="Useful Expressions/To make up your mind.jpeg" alt="To make up your mind">
+                <p>Decidirse</p>
+              </li> 
+           
+              <li class="play-word"> <button onclick="readPhrase('To run out of')">To run out of</button>
+                <img src="Useful Expressions/To run out of.jpeg" alt="To run out of">
+                <p>Quedarse sin</p>
+              </li> 
+            
+              <li class="play-word"> <button onclick="readPhrase('To take into account')">To take into account</button>
+                <img src="Useful Expressions/To take into account.jpeg" alt="To take into account">
+                <p>Tener en cuenta</p>
+              </li>   
+            
+            </div>
+          </section>
+
+
+          <section id="Technology" class="topic-section">
+                <h4>Technology</h4>
+                <div class="image-container">
+
+
+             <li class="play-word"> <button onclick="readPhrase('Browse')">Browse</button>
+                <img src="Technology/Browse.jpeg" alt="Browse">
+                <p>Navegar</p>
+              </li>
+  
+               
+                 <li class="play-word"> <button onclick="readPhrase('Cybersecurity')">Cybersecurity</button>
+                <img src="Technology/Cybersecurity.jpeg" alt="Cybersecurity">
+                <p>Ciberseguridad</p>
+              </li>
+
+
+              <li class="play-word"> <button onclick="readPhrase('Encryption')">Encryption</button>
+                <img src="Technology/Encryption.jpeg" alt="Encryption">
+                <p>Encriptación</p>
+                </li>
+            
+              <li class="play-word"> <button onclick="readPhrase('Streaming')">Streaming</button>
+                <img src="Technology/Streaming.jpeg" alt="Streaming">
+                <p>Transmisión en vivo</p>
+              </li> 
+
+
+              <li class="play-word"> <button onclick="readPhrase('Upgrade')">Upgrade</button>
+                <img src="Technology/Upgrade.jpeg" alt="Upgrade">
+                <p>Actualizar</p>
+              </li>
+
+           
+              <li class="play-word"> <button onclick="readPhrase('User Friendly')">User Friendly</button>
+                <img src="Technology/User Friendly.jpeg" alt="User Friendly">
+                <p>Fácil de usar</p>
+              </li>            
+            </div>
+          </section>
+
+
+
+        <section id="Travel & Culture" class="topic-section">
+                <h4>Travel & Culture</h4>
+                <div class="image-container">
+
+
+             <li class="play-word"> <button onclick="readPhrase('Cultural inmersion')">Cultural inmersion</button>
+                <img src="Travel & Culture/Cultural inmersion.jpeg" alt="Cultural inmersion">
+                <p>Inmersión cultural</p>
+              </li>
+  
+               
+                 <li class="play-word"> <button onclick="readPhrase('Customs')">Customs</button>
+                <img src="Travel & Culture/Customs.jpeg" alt="Customs">
+                <p>Aduana</p>
+              </li>
+
+
+              <li class="play-word"> <button onclick="readPhrase('Landmark')">Landmark</button>
+                <img src="Travel & Culture/Landmark.jpeg" alt="Landmark">
+                <p>Atracción turística</p>
+              </li>
+            
+            
+              <li class="play-word"> <button onclick="readPhrase('Local cuisine')">Local cuisine</button>
+                <img src="Travel & Culture/Local cuisine.jpeg" alt="Local cuisine">
+                <p>Cocina local</p>
+              </li> 
+           
+              <li class="play-word"> <button onclick="readPhrase('Sightseeing')">Sightseeing</button>
+                <img src="Travel & Culture/Sightseeing.jpeg" alt="Sightseeing">
+                <p>Hacer Turísmo</p>
+              </li> 
+            
+              <li class="play-word"> <button onclick="readPhrase('Travel itinerary')">Travel itinerary</button>
+                <img src="Travel & Culture/Travel itinerary.jpeg" alt="Travel itinerary">
+                <p>Itinerario de viaje</p>
+              </li>   
+            
+            </div>
+          </section>
+
+        </section> <!--END LISTENING-->
+
+<!-- Grammar -->
+      <section id="b1plus-grammar" class="subtab-content" style="display: none;">
+        <h3>Grammar Practice</h3>
+        <div id="subtab-grammar">
+
+<!-- 1. DEDUCTION IN PRESENT -->
+<article class="activity-card" data-actividad-id="DEDUCTION IN PRESENT (Grammar)">
+  <p><strong>1.Choose the correct sentence using a modal verb for deduction in the present</strong></p>
+  <button onclick="checkAnswer(this, true)">He must be tired after working all day.</button>
+  <button onclick="checkAnswer(this, false)">He must to be tired after working all day.</button>
+  <button onclick="checkAnswer(this, false)">He must being tired after working all day.</button>
+  <button onclick="checkAnswer(this, false)">He must have been tired after working all day.</button>
+  <p class="message-result"></p>
+  <button class="retry-btn" onclick="resetCard(this)" style="display:none; margin-top: 10px;">
+  🔄 Try again
+</button>
+</article>
+
+<!-- 2. WISH -->
+<article class="activity-card" data-actividad-id="WISH (Grammar)">
+  <p><strong>2.Which sentence uses the correct form of "wish"?.</strong></p>
+  <button onclick="checkAnswer(this, false)">I wish I have more free time.</button>
+  <button onclick="checkAnswer(this, true)">I wish I had more free time.</button>
+  <button onclick="checkAnswer(this, false)">I wish I will have more free time.</button>
+  <button onclick="checkAnswer(this, false)">I wish I would have more free time.</button>
+  <p class="message-result"></p>
+  <button class="retry-btn" onclick="resetCard(this)" style="display:none; margin-top: 10px;">
+  🔄 Try again
+</button>
+</article>
+
+
+<!--3.Order the phrase-->
+<article class="activity-card" data-actividad-id="actividad3(Grammar)">
+  <p><strong>3. Put the words in the correct order (click to build):</strong></p>
+
+  <!-- Palabras disponibles (arrastrables como botones) -->
+  <div id="wordOptions" class="drag-container" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px;">
+    <div class="draggable" draggable="true" style="background: #00ccff; color: white; padding: 10px 15px; border-radius: 8px; cursor: move; user-select: none; font-weight: bold;">If</div>
+    <div class="draggable" draggable="true" style="background: #00ccff; color: white; padding: 10px 15px; border-radius: 8px; cursor: move; user-select: none; font-weight: bold;">I</div>
+    <div class="draggable" draggable="true" style="background: #00ccff; color: white; padding: 10px 15px; border-radius: 8px; cursor: move; user-select: none; font-weight: bold;">had</div>
+    <div class="draggable" draggable="true" style="background: #00ccff; color: white; padding: 10px 15px; border-radius: 8px; cursor: move; user-select: none; font-weight: bold;">had</div>
+    <div class="draggable" draggable="true" style="background: #00ccff; color: white; padding: 10px 15px; border-radius: 8px; cursor: move; user-select: none; font-weight: bold;">more</div>
+    <div class="draggable" draggable="true" style="background: #00ccff; color: white; padding: 10px 15px; border-radius: 8px; cursor: move; user-select: none; font-weight: bold;">time</div>
+    <div class="draggable" draggable="true" style="background: #00ccff; color: white; padding: 10px 15px; border-radius: 8px; cursor: move; user-select: none; font-weight: bold;">yesterday,</div>
+    <div class="draggable" draggable="true" style="background: #00ccff; color: white; padding: 10px 15px; border-radius: 8px; cursor: move; user-select: none; font-weight: bold;">I</div>
+    <div class="draggable" draggable="true" style="background: #00ccff; color: white; padding: 10px 15px; border-radius: 8px; cursor: move; user-select: none; font-weight: bold;">would</div>
+    <div class="draggable" draggable="true" style="background: #00ccff; color: white; padding: 10px 15px; border-radius: 8px; cursor: move; user-select: none; font-weight: bold;">have</div>
+    <div class="draggable" draggable="true" style="background: #00ccff; color: white; padding: 10px 15px; border-radius: 8px; cursor: move; user-select: none; font-weight: bold;">finished</div>
+    <div class="draggable" draggable="true" style="background: #00ccff; color: white; padding: 10px 15px; border-radius: 8px; cursor: move; user-select: none; font-weight: bold;">the</div>
+    <div class="draggable" draggable="true" style="background: #00ccff; color: white; padding: 10px 15px; border-radius: 8px; cursor: move; user-select: none; font-weight: bold;">project</div>
+    <div class="draggable" draggable="true" style="background: #00ccff; color: white; padding: 10px 15px; border-radius: 8px; cursor: move; user-select: none; font-weight: bold;">with</div>
+    <div class="draggable" draggable="true" style="background: #00ccff; color: white; padding: 10px 15px; border-radius: 8px; cursor: move; user-select: none; font-weight: bold;">better</div>
+    <div class="draggable" draggable="true" style="background: #00ccff; color: white; padding: 10px 15px; border-radius: 8px; cursor: move; user-select: none; font-weight: bold;">results.</div>
+  </div>
+
+  <!-- Cuadro donde se colocan las palabras (zonas drop en fila) -->
+  <div id="sentenceBox" class="sentence-box" style="display: flex; flex-wrap: wrap; gap: 8px; border: 2px dashed #00ccff; padding: 15px; min-height: 60px; margin-bottom: 15px; border-radius: 8px; background: rgba(0, 204, 255, 0.05);">
+    <div class="drop-zone" data-correct="If" style="border: 1px solid #ccc; padding: 10px 15px; min-width: 50px; text-align: center; background: white; border-radius: 6px; flex: 1; min-height: 40px; display: flex; align-items: center; justify-content: center;"></div>
+    <div class="drop-zone" data-correct="I" style="border: 1px solid #ccc; padding: 10px 15px; min-width: 50px; text-align: center; background: white; border-radius: 6px; flex: 1; min-height: 40px; display: flex; align-items: center; justify-content: center;"></div>
+    <div class="drop-zone" data-correct="had" style="border: 1px solid #ccc; padding: 10px 15px; min-width: 50px; text-align: center; background: white; border-radius: 6px; flex: 1; min-height: 40px; display: flex; align-items: center; justify-content: center;"></div>
+    <div class="drop-zone" data-correct="had" style="border: 1px solid #ccc; padding: 10px 15px; min-width: 50px; text-align: center; background: white; border-radius: 6px; flex: 1; min-height: 40px; display: flex; align-items: center; justify-content: center;"></div>
+    <div class="drop-zone" data-correct="more" style="border: 1px solid #ccc; padding: 10px 15px; min-width: 50px; text-align: center; background: white; border-radius: 6px; flex: 1; min-height: 40px; display: flex; align-items: center; justify-content: center;"></div>
+    <div class="drop-zone" data-correct="time" style="border: 1px solid #ccc; padding: 10px 15px; min-width: 50px; text-align: center; background: white; border-radius: 6px; flex: 1; min-height: 40px; display: flex; align-items: center; justify-content: center;"></div>
+    <div class="drop-zone" data-correct="yesterday," style="border: 1px solid #ccc; padding: 10px 15px; min-width: 50px; text-align: center; background: white; border-radius: 6px; flex: 1; min-height: 40px; display: flex; align-items: center; justify-content: center;"></div>
+    <div class="drop-zone" data-correct="I would" style="border: 1px solid #ccc; padding: 10px 15px; min-width: 50px; text-align: center; background: white; border-radius: 6px; flex: 1; min-height: 40px; display: flex; align-items: center; justify-content: center;"></div>
+    <div class="drop-zone" data-correct="have" style="border: 1px solid #ccc; padding: 10px 15px; min-width: 50px; text-align: center; background: white; border-radius: 6px; flex: 1; min-height: 40px; display: flex; align-items: center; justify-content: center;"></div>
+    <div class="drop-zone" data-correct="finished" style="border: 1px solid #ccc; padding: 10px 15px; min-width: 50px; text-align: center; background: white; border-radius: 6px; flex: 1; min-height: 40px; display: flex; align-items: center; justify-content: center;"></div>
+    <div class="drop-zone" data-correct="the" style="border: 1px solid #ccc; padding: 10px 15px; min-width: 50px; text-align: center; background: white; border-radius: 6px; flex: 1; min-height: 40px; display: flex; align-items: center; justify-content: center;"></div>
+    <div class="drop-zone" data-correct="project" style="border: 1px solid #ccc; padding: 10px 15px; min-width: 50px; text-align: center; background: white; border-radius: 6px; flex: 1; min-height: 40px; display: flex; align-items: center; justify-content: center;"></div>
+    <div class="drop-zone" data-correct="with" style="border: 1px solid #ccc; padding: 10px 15px; min-width: 50px; text-align: center; background: white; border-radius: 6px; flex: 1; min-height: 40px; display: flex; align-items: center; justify-content: center;"></div>
+    <div class="drop-zone" data-correct="better" style="border: 1px solid #ccc; padding: 10px 15px; min-width: 50px; text-align: center; background: white; border-radius: 6px; flex: 1; min-height: 40px; display: flex; align-items: center; justify-content: center;"></div>
+    <div class="drop-zone" data-correct="results." style="border: 1px solid #ccc; padding: 10px 15px; min-width: 50px; text-align: center; background: white; border-radius: 6px; flex: 1; min-height: 40px; display: flex; align-items: center; justify-content: center;"></div> 
+  </div>
+
+  <!-- Botón verificar -->
+  <button id="checkBtn" onclick="checkDragOrder(this)" style="background: #00ccff; color: white; padding: 12px 20px; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 16px;">Check Order</button>
+  
+  <!-- Resultado -->
+  <p id="dragResult" class="message-result" style="margin-top: 15px; font-weight: bold; text-align: center;"></p>
+
+  <!-- Reintentar -->
+  <button class="retry-btn" style="display:none; margin-top: 10px; background: #99ccff; color: white; padding: 10px 15px; border: none; border-radius: 8px; cursor: pointer;" onclick="setupClickWords()">
+    🔄 Try again
+  </button>
+</article>
+
+
+<!-- 4. PHRASAL VERB -->
+<article class="activity-card" data-actividad-id="PHRASAL VERB (Grammar)">
+  <p><strong>4. Which sentence uses the correct form of the phrasal verb?</strong></p>
+  <button onclick="checkAnswer(this, true)">He gave up smoking last year.</button>
+  <button onclick="checkAnswer(this, false)">He gave off smoking last year.</button>
+  <button onclick="checkAnswer(this, false)">He gave in smoking last year.</button>
+  <button onclick="checkAnswer(this, false)">He gave out smoking last year.</button>
+  <p class="message-result"></p>
+  <button class="retry-btn" onclick="resetCard(this)" style="display:none; margin-top: 10px;">
+  🔄 Try again
+</button>
+</article>
+
+<!-- 5. WOULD RATHER -->
+<article class="activity-card" data-actividad-id="WOULD RATHER (Grammar)">
+  <p><strong>5. Choose the correct sentence using "would rather"</strong></p>
+  <button onclick="checkAnswer(this, false)">I would rather to stay home tonight.</button>
+  <button onclick="checkAnswer(this, true)">I would rather stay home tonight.</button>
+  <button onclick="checkAnswer(this, false)">I would rather staying home tonight.</button>
+  <button onclick="checkAnswer(this, false)">I would rather stayed home tonight.</button>
+  <p class="message-result"></p>
+    <button class="retry-btn" onclick="resetCard(this)" style="display:none; margin-top: 10px;">
+  🔄 Try again
+</button>
+</article>
+
+
+<!-- 6. PASSIVE VOICE -->
+<article class="activity-card" data-actividad-id="PASSIVE VOICE (Grammar)">
+  <p><strong>6. Which sentence uses the correct form of the passive voice?</strong></p>
+  <button onclick="checkAnswer(this, true)">The cake was eaten by the children.</button>
+  <button onclick="checkAnswer(this, false)">The cake ate by the children.</button>
+  <button onclick="checkAnswer(this, false)">The cake is eating by the children.</button>
+    <button onclick="checkAnswer(this, false)">The cake has eaten by the children.</button>
+  <p class="message-result"></p>
+  <button class="retry-btn" onclick="resetCard(this)" style="display:none; margin-top: 10px;">
+  🔄 Try again
+</button>
+</article>
+
+<!-- 7. MIXED CONDTIIONAL -->
+<article class="activity-card" data-actividad-id="MIXED CONDITIONAL (Grammar)">
+  <p><strong>7. Choose the correct sentence using a mixed conditional:</strong></p>
+  <button onclick="checkAnswer(this, false)">If I had studied harder, I would pass the exam.</button>
+  <button onclick="checkAnswer(this, false)">If I had studied harder, I would have passed the exam.</button>
+  <button onclick="checkAnswer(this, true)">If I had studied harder, I would be passing the exam now.</button>
+  <button onclick="checkAnswer(this, false)">If I studied harder, I would have passed the exam.</button>
+  <p class="message-result"></p>
+  <button class="retry-btn" onclick="resetCard(this)" style="display:none; margin-top: 10px;">
+  🔄 Try again
+</button>
+</article>
+
+<!-- 8. USED TO -->
+<article class="activity-card" data-actividad-id="USED TO (Grammar)">
+  <p><strong>8. Which sentence uses the correct form of "used to"?</strong></p>
+  <button onclick="checkAnswer(this, true)">I used to play football when I was a child.</button>
+  <button onclick="checkAnswer(this, false)">I use to play football when I was a child.</button>
+  <button onclick="checkAnswer(this, false)">I am used to play football when I was a child.</button>
+  <button onclick="checkAnswer(this, false)">I was used to play football when I was a child.</button>
+  <p class="message-result"></p>
+  <button class="retry-btn" onclick="resetCard(this)" style="display:none; margin-top: 10px;">
+  🔄 Try again
+</button>
+</article>
+
+<!-- 9. CONNECTOR OF CONTRAST -->
+<article class="activity-card" data-actividad-id="CONNECTOR OD CONTRAST (Grammar)">
+  <p><strong>9. Choose the correct sentence using a connector of contrast</strong></p>
+  <button onclick="checkAnswer(this, false)">Despite it was raining, we went for a walk.</button>
+  <button onclick="checkAnswer(this, false)">Even it was raining, we went for a walk.</button>
+  <button onclick="checkAnswer(this, true)">Although it was raining, we went for a walk.</button>
+  <button onclick="checkAnswer(this, false)">However it was raining, we went for a walk.</button>
+  <p class="message-result"></p>
+  <button class="retry-btn" onclick="resetCard(this)" style="display:none; margin-top: 10px;">
+  🔄 Try again
+</button>
+</article>    
+
+<!-- 10. SO OR SUCH -->
+<article class="activity-card" data-actividad-id="SO OR SUCH (Grammar)">
+  <p><strong>10. Which sentence uses the correct form of "so" or "such"?</strong></p>
+  <button onclick="checkAnswer(this, false)">It was so a beautiful day that we went to the park.</button>
+  <button onclick="checkAnswer(this, false)">It was such beautiful day that we went to the park.</button>
+  <button onclick="checkAnswer(this, false)">It was so beautiful day that we went to the park.</button>
+  <button onclick="checkAnswer(this, true)">It was such a beautiful day that we went to the park.</button>
+  <p class="message-result"></p>
+    <button class="retry-btn" onclick="resetCard(this)" style="display:none; margin-top: 10px;">
+  🔄 Try again
+</button>
+</article>   
+
+<!-- 11. Matching activity -->
+
+<article class="activity-card" id="match-activity" data-actividad-id="actividad11 (Grammar)">
+  <p><strong>11. Match each word with its corresponding image:</strong></p>
+
+  <!-- Fila de palabras -->
+  <div class="match-row" id="wordRow"></div>
+
+  <!-- Fila de imágenes -->
+  <div class="match-row" id="imageRow"></div>
+
+  <!-- Resultado -->
+  <p class="message-result" id="matchResult"></p>
+
+  <!-- Botón de verificar -->
+  <button class="check-btn" id="checkButton" onclick="checkMatches()">✔️ Check</button>
+
+  <!-- Botón de reinicio -->
+  <button class="retry-btn" id="tryAgainButton" style="display:none;" onclick="setupMatchActivity()">🔄 Try again</button>
+</article>
+
+</section> <!----End Grammar-->
+
+<!-- Speaking B1+-->
+<section id="b1plus-speaking" class="subtab-content" style="display: none;">
+  <h3>🗣️ Speaking Section</h3>
+  <div class="speaking-exercise">
+    
+    <!-- Tarjeta 1: Travel -->
+    <article class="activity-card" data-dialogos='[
+      { "pregunta": "Have you planned your travel itinerary yet?", "respuesta": "Yes! First, I’ll do some sightseeing around the city." },
+      { "pregunta": "That sounds great! Don’t forget to visit the main landmark", "respuesta": "Of course! Then, I want to try the local cuisine." },
+      { "pregunta": "Good idea! It’s a great way to experience the cultural side of the city.", "respuesta": "And at the airport, I’ll have to go through customs, right?" },
+      { "pregunta": "Yes, just make sure to have your passport ready!", "respuesta": "Oh yeah, I almost forgot it!" }
+    ]'>
+      <p>✈️ <strong>Topic:</strong> Exploring Culture Through Travel!</p>  
+      <p><strong>Say aloud:</strong> <span class="fraseObjetivo"></span></p>
+      <button class="speakBtn">🎤 Speak</button>
+      <button class="repeatPhraseBtn">🔊 Listen</button>
+      <p class="resultado"></p>
+      <p class="mensajeError error-message hidden">❌ Incorrect. Try again.</p>
+      <button class="retryBtn hidden">🔄 Retry</button>
+      <p class="message-result"></p>
+      <button class="nextBtn">➡️ Next</button>
+      <button class="repeatAnswerBtn hidden">🗣️ Listen</button>
+    </article>
+
+  <!-- Tarjeta 2: University -->
+<article class="activity-card" data-dialogos='[
+  { "pregunta": "I can’t make up my mind about which university to choose.", "respuesta": "Have you taken into account the tuition fees and location?" },
+  { "pregunta": "Yes, but I want a strong science program too.", "respuesta": "Then you should go the extra mile and visit the campuses." },
+  { "pregunta": "That’s true! I need to come up with a plan for the trip.", "respuesta": "And don’t worry, you’ll get the hang of everything once classes start!" },
+  { "pregunta": "I hope so! I just don’t want to run out of time to apply.", "respuesta": "Then make sure to submit your application early!" }
+]'>
+  <p>🏫 <strong>Topic:</strong> Choosing the Right Path!</p>  
+  <p><strong>Say aloud:</strong> <span class="fraseObjetivo"></span></p>
+  <button class="speakBtn">🎤 Speak</button>
+  <button class="repeatPhraseBtn">🔊 Listen</button>
+  <p class="resultado"></p>
+  <p class="mensajeError error-message hidden">❌ Incorrect. Try again.</p>
+  <button class="retryBtn hidden">🔄 Retry</button>
+  <p class="message-result"></p>
+  <button class="nextBtn">➡️ Next</button>
+  <button class="repeatAnswerBtn hidden">🗣️ Listen</button>
+</article>
+  </div>
+</section> <!-----End Speaking B1+-->
+
+        <!-- Reading -->
+         <!-- Reading B1+-->
+        <section id="b1plus-reading" class="subtab-content" style="display: none;">
+         <article class="activity-card">
+            <h3>📖 Reading Section</h3>
+            <h4>A Day in London</h4>
+            <p>Sam arrived in London early in the morning. His first stop was Big Ben, one of the most famous landmarks in the city. He took pictures and admired the historic architecture.</p>
+            <p>Next, he decided to explore Covent Garden, where he watched street performers and visited local shops. He bought a travel guide to learn more about the city's history.</p>
+            <p>For lunch, Sam tried fish and chips, a traditional British dish. He loved the crispy fish and warm fries!</p>
+            <p>Before heading back to his hotel, he took a boat ride along the River Thames, enjoying the beautiful city views.</p>
+            <p>Sam had an amazing day and promised to come back soon!</p>
+            <button onclick="speakReadingText(this)">🔊 Read aloud</button>
+           <button class="stop-btn" style="display: none;" onclick="stopReading(this)">⏹️ Stop</button>
+
+
+            <p><strong>What did Sam buy in Covent Garden?</strong></p>
+            <button onclick="checkReadingAnswer(this, false)">A TS-themed T-shirt</button>
+            <button onclick="checkReadingAnswer(this, true)">A travel guide</button>
+            <button onclick="checkReadingAnswer(this, false)">A box of chocolates</button>
+            <p class="message-result"></p>
+            <button class="retry-btn" onclick="resetCard(this)" style="display: none;">🔄 Try Again</button>
+          </article>
+
+          <article class="activity-card">
+            <h4>The Lost Passport</h4>
+           <p>Mia was ready for her trip to Italy. She packed her luggage, checked her ticket, and left for the airport. When she reached customs, she realized something terrible—her passport was missing!</p>
+           <p>She searched her travel bag but couldn't find it. Panicked, she called her brother. "Check my desk!" she said. A minute later, her brother replied, "I found it!"</p>
+           <p>Mia rushed home, grabbed the passport, and hurried back. She arrived just in time for boarding. Exhausted but relieved, she smiled. The adventure was about to begin! </p>
+            <button onclick="speakReadingText(this)">🔊 Read aloud</button>
+           <button class="stop-btn" style="display: none;" onclick="stopReading(this)">⏹️ Stop</button>
+
+
+            <p><strong>Where was Mia's passport?</strong></p>
+            <button onclick="checkReadingAnswer(this, false)">In her suitcase</button>
+            <button onclick="checkReadingAnswer(this, false)">At the airport</button>
+            <button onclick="checkReadingAnswer(this, true)">In her desk</button>
+            <p class="message-result"></p>
+            <button class="retry-btn" onclick="resetCard(this)" style="display: none;">🔄 Try Again</button>
+          </article>
+
+          <article class="activity-card">
+            <h4>A New Friendship</h4>
+            <p>Vale had just moved to a new neighborhood. At first, she felt lonely. One day, her neighbor, Brillo, invited her for coffee. They talked about their hobbies and favorite movies.</p>
+            <p>Soon, they started meeting every weekend. Brillo introduced Vale to his friends, and they all got along well. After a few months, Vale felt at home.</p>
+            <p>One day, Brillo said, "I'm glad we're friends. Moving to a new place can be hard." Vale smiled. "Yes, but thanks to you, it was much easier!" </p>
+            <button onclick="speakReadingText(this)">🔊 Read aloud</button>
+            <button class="stop-btn" style="display: none;" onclick="stopReading(this)">⏹️ Stop</button>
+
+
+            <p><strong>How did Vale feel at first?</strong></p>
+            <button onclick="checkReadingAnswer(this, false)">Excited</button>
+            <button onclick="checkReadingAnswer(this, true)">Lonely</button>
+            <button onclick="checkReadingAnswer(this, false)">Confident</button>
+            <p class="message-result"></p>
+            <button class="retry-btn" onclick="resetCard(this)" style="display: none;">🔄 Try Again</button>
+          </article>
+
+        </section> <!----End Reading B1-->  
+</section> <!---End B1-->
+
+<!-- Navegación global entre subtabs -->
+<div id="navigation-buttons" style="display: flex; justify-content: space-between; margin-top: 2rem;">
+  <div id="last-section-btn" style="text-align: left; display: none;">
+    <button onclick="mostrarSubtabAnterior()" style="font-size: 1.2rem;">⬅️ Last</button>
+  </div>
+
+  <div id="next-section-btn" style="text-align: right;">
+    <button onclick="mostrarSiguienteSubtab()" style="font-size: 1.2rem;">➡️ Next</button>
+  </div>
+</div>
+
+      </section>
+    </main>
+  </div>
+
+  <footer>
+  <h5>&copy; Mahanaym 2025 By Elizabeth Román, Leandro Escorza, Abigail Umaquisa y Matias Vela
+
+  </h5>
+</footer>
+ <script src="scriptb1plus.js"></script>
+</body>
+</html>
